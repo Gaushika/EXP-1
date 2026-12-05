@@ -53,14 +53,14 @@ b. To verify Kirchhoff's Current Law (KCL) for the given circuit.
 
 ### A. KVL circuit diagram
 
-<img width="1530" height="1351" alt="WhatsApp Image 2026-12-03 at 13 36 54" src="https://github.com/user-attachments/assets/db0e857a-fcdd-48c3-ac7b-95b962324e33" />
+<img width="1200" height="1600" alt="WhatsApp Image 2026-12-05 at 12 15 37 PM (1)" src="https://github.com/user-attachments/assets/5a399ef7-cc41-48ad-8d66-497016bcdb11" />
 
 
 **Figure 1:** KVL verification circuit
 
 ### B. KCL circuit diagram
 
-<img width="1530" height="1351" alt="WhatsApp Image 2026-12-03 at 13 36 54" src="https://github.com/user-attachments/assets/8f5a7848-4820-46bc-ab85-9c4efaf77dab" />
+<img width="1200" height="1600" alt="WhatsApp Image 2026-12-05 at 12 15 37 PM" src="https://github.com/user-attachments/assets/8a0e8dc6-95fd-429d-9fef-aa8f7ce97056" />
 
 
 **Figure 2:** KCL verification circuit
@@ -106,7 +106,7 @@ According to KVL, **Vs = VR1 + VR2 + VR3**.
 
 Substitute the observed values and verify that the algebraic sum of the voltage drops is approximately equal to the supply voltage.
 
-<img width="1600" height="1426" alt="WhatsApp Image 2026-12-03 at 13 37 23" src="https://github.com/user-attachments/assets/813f9a9d-cb06-498c-83c0-677d11c7acd2" />
+<img width="1200" height="1600" alt="WhatsApp Image 2026-12-05 at 12 15 38 PM" src="https://github.com/user-attachments/assets/b5f3ceff-a93f-46c0-bef2-bd4a581e52c8" />
 
 
 **Figure 5:** KVL calculation
@@ -117,7 +117,7 @@ According to KCL, **It = I1 + I2 + I3**.
 
 Substitute the observed values and verify that the total current entering the node is approximately equal to the sum of the branch currents.
 
-<img width="1417" height="1497" alt="WhatsApp Image 2026-12-03 at 13 37 36" src="https://github.com/user-attachments/assets/bb191a96-bbff-4f2b-9858-60062d2aa501" />
+<img width="1200" height="1600" alt="WhatsApp Image 2026-12-05 at 12 15 38 PM (1)" src="https://github.com/user-attachments/assets/ba2f38c6-8907-4d85-bd27-9ad16ab71666" />
 
 
 **Figure 6:** KCL calculation
